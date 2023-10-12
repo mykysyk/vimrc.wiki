@@ -1,2 +1,4 @@
 - [Home](https://github.com/mykysyk/vimrc/wiki)
-  - [Page1]()
+  - [Page　1](https://github.com/mykysyk/vimrc/wiki/Page1)
+  - [Page　2](https://github.com/mykysyk/vimrc/wiki/Page２)
+  - [Page　3](https://github.com/mykysyk/vimrc/wiki/Page3)
